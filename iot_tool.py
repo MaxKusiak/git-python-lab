@@ -151,7 +151,7 @@ def calculate_variant_5():
  sensors=set(active_sensors)
  print('множина датчиків дрона: ',sensors)
  print('У дрона є сенсор IMU') if (H>10 and ('IMU' in sensors)) else print('У дрона нема сенсора IMU')
-calculate_variant_5()
+
 
 
 def calculate_variant_6():
